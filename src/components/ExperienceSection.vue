@@ -4,7 +4,7 @@ const jobs = [
     title: 'Freelance PHP Developer',
     company: 'Self-employed — ducdev.work',
     companyUrl: 'https://ducdev.work',
-    period: '2024 — Present',
+    period: '2026 — Present',
     side: 'right',
     badge: 'Current',
     duties: [
@@ -17,10 +17,10 @@ const jobs = [
     tags: ['PHP', 'Laravel', 'Vue.js', 'React', 'Next.js', 'Docker', 'WebSocket', 'RabbitMQ'],
   },
   {
-    title: 'PHP Developer — Fresher → Middle',
+    title: 'PHP Developer',
     company: 'GMO-Z.com RUNSYSTEM',
     companyUrl: 'https://runsystem.net',
-    period: '2022 — 2024',
+    period: '2022 — 2026',
     side: 'left',
     badge: null,
     duties: [

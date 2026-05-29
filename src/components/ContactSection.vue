@@ -16,7 +16,7 @@ async function submit() {
 
 const contactInfo = [
   { icon: 'fa-globe', label: 'Website', value: 'ducdev.work', href: 'https://ducdev.work' },
-  { icon: 'fa-envelope', label: 'Email', value: 'duc@ducdev.work', href: 'mailto:duc@ducdev.work' },
+  { icon: 'fa-envelope', label: 'Email', value: 'ducdev.work@gmail.com', href: 'mailto:ducdev.work@gmail.com' },
   { icon: 'fa-map-marker-alt', label: 'Location', value: 'Hanoi, Vietnam', href: null },
 ]
 </script>

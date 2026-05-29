@@ -109,7 +109,7 @@ const inProgress = [
 </script>
 
 <template>
-  <section id="certs" class="section">
+  <section id="certs" class="section" style="display: none;">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
 
       <!-- Header -->

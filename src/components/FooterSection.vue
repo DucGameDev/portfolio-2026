@@ -28,7 +28,7 @@ function goTo(id) {
           class="text-sm text-slate-600 hover:text-purple-400 transition-colors capitalize"
         >{{ link }}</button>
       </div>
-      <p class="text-xs text-slate-700">© 2024 Nguyen Minh Duc — ducdev.work. All rights reserved.</p>
+      <p class="text-xs text-slate-700">© 2026 Nguyen Minh Duc — ducdev.work. All rights reserved.</p>
     </div>
   </footer>
 </template>

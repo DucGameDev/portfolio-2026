@@ -32,7 +32,7 @@ I'm comfortable owning features end-to-end: designing the database schema, imple
 - 🔭 Currently **freelancing** at [ducdev.work](https://ducdev.work) — open to projects
 - 🌱 Currently learning **Python** for automation & data processing
 - 💬 Ask me about **Laravel**, **REST API design**, **MySQL optimization**, **Redis**, **WebSocket**
-- 📫 Reach me at: **duc@ducdev.work**
+- 📫 Reach me at: **ducdev.work@gmail.com**
 - ⚡ Fun fact: I write cleaner commit messages than most people write essays
 
 ---
@@ -84,7 +84,7 @@ I'm comfortable owning features end-to-end: designing the database schema, imple
 
 ## 🏢 Work Experience
 
-### Freelance PHP Developer — Self-employed *(2024 – Present)*
+### Freelance PHP Developer — Self-employed *(2026 – Present)*
 > Independent contractor at [ducdev.work](https://ducdev.work)
 
 - Deliver end-to-end backend solutions: REST APIs, admin panels, e-commerce systems
@@ -93,7 +93,7 @@ I'm comfortable owning features end-to-end: designing the database schema, imple
 - Consult on architecture decisions — stack selection, caching strategy, and DB schema design
 - **Stack:** PHP, Laravel, Vue.js, React, Next.js, Docker, WebSocket, RabbitMQ
 
-### PHP Developer (Fresher → Middle) — GMO-Z.com RUNSYSTEM *(2022 – 2024)*
+### PHP Developer (Fresher → Middle) — GMO-Z.com RUNSYSTEM *(2022 – 2026)*
 > Member of GMO Internet Group — Hanoi, Vietnam
 
 - Grew from Fresher to Middle level through intensive internal training (PHP OOP, Laravel, Git, Japanese IT culture)
@@ -176,7 +176,7 @@ I'm comfortable owning features end-to-end: designing the database schema, imple
 | | |
 |---|---|
 | 🌐 Portfolio | [ducdev.work](https://ducdev.work) |
-| 📧 Email | [duc@ducdev.work](mailto:duc@ducdev.work) |
+| 📧 Email | [ducdev.work@gmail.com](mailto:ducdev.work@gmail.com) |
 | 🐙 GitHub | [github.com/ducdev](https://github.com/ducdev) |
 | 📍 Location | Hanoi, Vietnam |
 
@@ -207,5 +207,5 @@ npm run build
 ---
 
 <div align="center">
-  <sub>© 2024 Nguyen Minh Duc — ducdev.work</sub>
+  <sub>© 2026 Nguyen Minh Duc — ducdev.work</sub>
 </div>

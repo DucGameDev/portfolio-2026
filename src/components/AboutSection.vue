@@ -8,13 +8,13 @@ const details = [
   { icon: 'fa-map-marker-alt', label: 'Location',   value: 'Hanoi, Vietnam' },
   { icon: 'fa-briefcase',      label: 'Status',      value: 'Freelancer — Open to projects' },
   { icon: 'fa-graduation-cap', label: 'Education',   value: 'BKACAD Academy of Technology' },
-  { icon: 'fa-language',       label: 'Languages',   value: 'Vietnamese, English (B2)' },
+  { icon: 'fa-language',       label: 'Languages',   value: 'Vietnamese, English (B2), Japanese (N5)' },
 ]
 
 const socials = [
   { icon: 'fab fa-github',   label: 'GitHub',   href: 'https://github.com/ducdev' },
   { icon: 'fas fa-globe',    label: 'Website',  href: 'https://ducdev.work' },
-  { icon: 'fas fa-envelope', label: 'Email',    href: 'mailto:duc@ducdev.work' },
+  { icon: 'fas fa-envelope', label: 'Email',    href: 'mailto:ducdev.work@gmail.com' },
 ]
 </script>
 
