@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --purple: #8b5cf6;
+    --cyan: #06b6d4;
+    --gradient: linear-gradient(135deg, #8b5cf6, #06b6d4);
+    --gradient-text: linear-gradient(135deg, #a78bfa, #22d3ee);
+    --border: rgba(255,255,255,0.08);
+    --border-hover: rgba(139,92,246,0.4);
+    --shadow-glow: 0 0 30px rgba(139,92,246,0.15);
+    --shadow-card: 0 20px 60px rgba(0,0,0,0.4);
+    --nav-height: 70px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #050510;
+    overflow-x: hidden;
+    cursor: none;
+  }
+
+  ::selection { background: rgba(139,92,246,0.35); color: #fff; }
+
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: #050510; }
+  ::-webkit-scrollbar-thumb { background: var(--gradient); border-radius: 10px; }
+
+  @media (pointer: coarse) {
+    body { cursor: auto; }
+    a, button { cursor: pointer; }
+  }
+}
+
+@layer components {
+  /* ---- Gradient text ---- */
+  .gradient-text {
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* ---- Glass card ---- */
+  .glass-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .glass-card:hover {
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* ---- Buttons ---- */
+  .btn-primary {
+    @apply inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full font-semibold text-white transition-all duration-300;
+    background: var(--gradient);
+    box-shadow: 0 4px 20px rgba(139,92,246,0.35);
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(139,92,246,0.5);
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full font-semibold text-slate-100 transition-all duration-300;
+    border: 1.5px solid var(--border-hover);
+  }
+  .btn-outline:hover {
+    background: rgba(139,92,246,0.1);
+    transform: translateY(-2px);
+  }
+
+  /* ---- Section layout ---- */
+  .section {
+    @apply py-16 md:py-24 relative z-10;
+  }
+
+  .section-tag {
+    @apply inline-block text-xs font-semibold tracking-widest uppercase px-4 py-1.5 rounded-full mb-4;
+    color: var(--purple);
+    background: rgba(139,92,246,0.12);
+    border: 1px solid rgba(139,92,246,0.25);
+  }
+
+  /* ---- Skill bar ---- */
+  .skill-bar-fill {
+    @apply h-full rounded-full relative;
+    width: 0;
+    transition: width 1.2s cubic-bezier(0.4,0,0.2,1);
+  }
+  .skill-bar-fill::after {
+    content: '';
+    @apply absolute right-0 top-0 bottom-0 rounded-full;
+    width: 12px;
+    background: rgba(255,255,255,0.5);
+    filter: blur(4px);
+  }
+
+  /* ---- Code syntax ---- */
+  .c-keyword { color: #c792ea; }
+  .c-class    { color: #82aaff; }
+  .c-fn       { color: #82aaff; }
+  .c-var      { color: #f07178; }
+  .c-str      { color: #c3e88d; }
+  .c-num      { color: #f78c6c; }
+  .c-punct    { color: #89ddff; }
+}
